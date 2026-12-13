@@ -7,7 +7,7 @@
 display: grid;
 grid-template-columns: repeat(8,20%);
 grid-template-rows: repeat(9,100px);
-gap: 10, 10;
+gap: 10px 10px;
 }
 .div1{
     background-color: aqua;
